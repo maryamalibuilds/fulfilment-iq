@@ -6,6 +6,22 @@ A reproducible decision-support prototype that joins **observed retail demand** 
 
 **Research prototype, not a deployed warehouse product.** The transaction data are historical and real; the warehouse layout, costs, walking speed, storage capacity and outcomes are simulated. Newly observed SKUs are assigned to a shared spare location at first arrival; this assumes instantaneous availability and excludes receiving/replenishment cost. No real operational savings are claimed.
 
+## Interactive demo
+
+**[Launch the live warehouse dashboard](https://maryamalibuilds.github.io/fulfilment-iq/)** · [Business case study (PDF)](docs/CASE_STUDY.pdf)
+
+Explore the analytics dashboard, compare inventory and routing policies, and replay 320 scenarios calculated by the Python simulator. No installation or sign-in is required. The browser preview uses precomputed route results; the full Python application performs route planning and replanning dynamically.
+
+### Dashboard
+
+![Actual operational overview showing simulated picking distances, key performance indicators and model assumptions](docs/screenshots/operational-overview.jpg)
+
+### Route simulator and demand analytics
+
+| Completed route with an aisle obstruction | Historical demand and quality checks |
+|---|---|
+| ![Actual route simulator with A-star, an obstruction and a completed path](docs/screenshots/route-simulator.jpg) | ![Actual demand analytics showing valid transactions and top SKUs](docs/screenshots/demand-analytics.jpg) |
+
 ## Key findings
 
 | Matched scenario (19,773 held-out invoices each) | Modelled travel / order |
