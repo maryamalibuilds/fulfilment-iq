@@ -1,0 +1,2 @@
+# Only needed if regenerating the database from the original workbook.
+openpyxl>=3.1,<4

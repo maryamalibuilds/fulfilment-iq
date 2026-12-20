@@ -1,0 +1,5 @@
+slotting,routing,label,orders,avg_distance_m,median_distance_m,p95_distance_m,total_distance_km,avg_estimated_minutes,total_estimated_hours,avg_pick_faces,estimated_orders_per_active_hour
+random,invoice,Random storage / invoice order,19773,729.42,510.0,2040.0,14422.812,25.894,8533.403,20.869,2.317
+random,nearest,Random storage / nearest stop,19773,255.759,237.0,483.0,5057.121,19.315,6365.419,20.869,3.106
+demand,invoice,Demand slotting / invoice order,19773,597.851,435.0,1641.0,11821.305,23.639,7790.277,18.018,2.538
+demand,nearest,Demand slotting / nearest stop,19773,216.703,201.0,420.0,4284.864,18.345,6045.731,18.018,3.271

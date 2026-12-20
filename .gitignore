@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+data/*.zip
+data/*.xlsx
+data/*.new
+data/*.sqlite
+test-artifacts/
+results/order_metrics.csv
+data/*.part
