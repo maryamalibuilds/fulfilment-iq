@@ -1,7 +1,6 @@
 # Fulfilment IQ
 ### Warehouse optimisation & operational intelligence
 
-**Maryam Ali · Personal portfolio project**
 
 A reproducible decision-support prototype that joins **observed retail demand** to a modelled warehouse. Compare storage assignment and order-picking sequence policies on identical out-of-sample invoices, including new SKUs assigned to shared reserve slots when first encountered, then inspect single-order paths and dynamic replanning in a browser.
 
